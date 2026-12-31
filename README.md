@@ -4,7 +4,8 @@ Power BI dashboard analysing e-commerce sales and customer behaviour (2021–202
 
 An interactive Power BI dashboard analysing sales growth, product performance, customer behaviour, marketing campaigns, delivery and customer satisfaction.
 
-![Dashboard](images/dashboard.png)
+![Dashboard](https://github.com/anamshujaat26/e-Commerce-Sales-and-Customer-Behaviour-Analysis/blob/6d253fc931fd4ffd2e8fb1cff0a3c71459d8509c/eCommerce%20Sales%20Dashboard-1.png)
+
 
 ## Business problem
 The company wants to monitor profit and growth from 2021 to 2025, compare repeat and non-repeat customers, assess marketing campaigns, and track delivery, returns and satisfaction.
